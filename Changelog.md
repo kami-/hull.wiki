@@ -1,0 +1,23 @@
+###[v0.2.1](https://github.com/kami-/hull/releases/tag/v0.2.1)
+* *[Fix]* - Host safety timer stopping
+* *[Fix]* - ACE Ruck locality
+* *[Feature]* - Added ACE Cookoff and AI grass viewblock modules
+
+---
+
+###[v0.2.0](https://github.com/kami-/hull/releases/tag/v0.2.0)
+* *[Feature]* - Mission param for date/moon cycle
+* *[Feature]* - Mission param for time of day
+* *[Feature]* - Mission param for weather
+* *[Feature]* - Mission param for safety timer
+* *[Feature]* - Spectator mode after death
+* *[Fix]* - ACE IFAK locality
+
+---
+
+###[v0.1.0](https://github.com/kami-/hull/releases/tag/v0.1.0)
+* *[Feature]* - Briefing
+* *[Feature]* - Gear
+* *[Feature]* - Group markers
+* *[Feature]* - Fireteam markers
+* *[Feature]* - ACRE initializaton
