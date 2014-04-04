@@ -1,3 +1,8 @@
+###[v0.2.2](https://github.com/kami-/hull/releases/tag/v0.2.1)
+* *[Fix]* - Radios weren't assigned correctly
+
+---
+
 ###[v0.2.1](https://github.com/kami-/hull/releases/tag/v0.2.1)
 * *[Fix]* - Host safety timer stopping
 * *[Fix]* - ACE Ruck locality
