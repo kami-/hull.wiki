@@ -1,3 +1,9 @@
+###[v0.2.3](https://github.com/kami-/hull/releases/tag/v0.2.1)
+* *[Fix]* - Gear errors
+* *[Enhancement]* - Variuos gear and sqm changes
+
+---
+
 ###[v0.2.2](https://github.com/kami-/hull/releases/tag/v0.2.1)
 * *[Fix]* - Radios weren't assigned correctly
 
