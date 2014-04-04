@@ -1,6 +1,6 @@
 ###[v0.2.3](https://github.com/kami-/hull/releases/tag/v0.2.1)
 * *[Fix]* - Gear errors
-* *[Enhancement]* - Variuos gear and sqm changes
+* *[Enhancement]* - Various gear and sqm changes
 
 ---
 
