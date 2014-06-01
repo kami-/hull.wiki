@@ -1,10 +1,15 @@
-###[v0.2.3](https://github.com/kami-/hull/releases/tag/v0.2.1)
+###[v0.2.4](https://github.com/kami-/hull/releases/tag/v0.2.4)
+* *[Fix]* - Wierd ACRE issue with INDEPENDENT side, where long range radios where broadcasting on short range radios.
+
+---
+
+###[v0.2.3](https://github.com/kami-/hull/releases/tag/v0.2.3)
 * *[Fix]* - Gear errors
 * *[Enhancement]* - Various gear and sqm changes
 
 ---
 
-###[v0.2.2](https://github.com/kami-/hull/releases/tag/v0.2.1)
+###[v0.2.2](https://github.com/kami-/hull/releases/tag/v0.2.2)
 * *[Fix]* - Radios weren't assigned correctly
 
 ---
