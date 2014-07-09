@@ -1,3 +1,11 @@
+###[v0.3.0](https://github.com/kami-/hull/releases/tag/v0.3.0)
+* *[Enhancement]* - Reorganized header files
+* *[Enhancement]* - Event system
+* *[Feature]* - Custom markers
+* *[Enhancement]* - Now time is synchronized from the server
+
+---
+
 ###[v0.2.4](https://github.com/kami-/hull/releases/tag/v0.2.4)
 * *[Fix]* - Wierd ACRE issue with INDEPENDENT side, where long range radios where broadcasting on short range radios.
 
