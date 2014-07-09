@@ -1,7 +1,7 @@
 #Install
 
 * Copy the `hull\` folder to the mission's root directory.
-* Insert `#include hull\hull.h` line into the `description.ext` file.
+* Insert `#include "hull\hull.h"` line into the `description.ext` file.
 
 ##Adding gear template
 
