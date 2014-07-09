@@ -1,3 +1,8 @@
+###[v0.3.1](https://github.com/kami-/hull/releases/tag/v0.3.1)
+* *[Fix]* - Fixed duplicated notes
+
+---
+
 ###[v0.3.0](https://github.com/kami-/hull/releases/tag/v0.3.0)
 * *[Enhancement]* - Reorganized header files
 * *[Enhancement]* - Event system
