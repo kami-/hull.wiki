@@ -2,7 +2,7 @@
 ##Custom Markers
 
 
-####hull_marker_fnc_addCustomMarker
+###`hull_marker_fnc_addCustomMarker`
 Creates a marker with given configuration, that will "follow" the object with given delay.
 
 ######Arguments
@@ -16,15 +16,17 @@ Name | Type | Required | Default value | Description
 `_size` | Array | No | `[1, 1]` | The size of the marker. See [setMarkerSize](https://community.bistudio.com/wiki/setMarkerSize).
 `_text` | String | No | `""` | The text of the marker.
 
+Note that, optional here means, that you can only ommit the arguments after last argument you specified. For example if you cannot call the function like this `[_unit, 2, "ColorGreen"] call hull_marker_fnc_addCustomMarker`. You have to specify every argument before the color.
+
 ######Return
 Name | Type | Description
 :----|:-----|:-------------
 `markerId` | Integer | The id of the marker. This can be used to de/activate, delete the marker.
 
-Note that, optional here means, that you can only ommit the arguments after last argument you specified. For example if you cannot call the function like this `[_unit, 2, "ColorGreen"] call hull_marker_fnc_addCustomMarker`. You have to specify every argument before the color.
-
+######Examples
 ---
-####hull_marker_fnc_deactivateCustomMarker
+
+###`hull_marker_fnc_deactivateCustomMarker`
 Deactivates the marker, meaning that the position of the marker won't be updated.
 
 ######Arguments
@@ -33,11 +35,11 @@ Name | Type | Required | Default value | Description
 `_markerId` | Integer | Yes |  | The id returned when the marker was created.
 
 ######Return
-Name | Type | Description
-:----|:-----|:-------------
 
+######Examples
 ---
-####hull_marker_fnc_activateCustomMarker
+
+###`hull_marker_fnc_activateCustomMarker`
 
 Activates the marker, meaning that the position of the marker will be updated again.
 
@@ -47,11 +49,11 @@ Name | Type | Required | Default value | Description
 `_markerId` | Integer | Yes |  | The id returned when the marker was created.
 
 ######Return
-Name | Type | Description
-:----|:-----|:-------------
 
+######Examples
 ---
-####hull_marker_fnc_deleteCustomMarker
+
+###`hull_marker_fnc_deleteCustomMarker`
 
 Deletes the marker. It cannot be activated after it has been deleted.
 
@@ -61,5 +63,5 @@ Name | Type | Required | Default value | Description
 `_markerId` | Integer | Yes |  | The id returned when the marker was created.
 
 ######Return
-Name | Type | Description
-:----|:-----|:-------------
+
+######Examples
