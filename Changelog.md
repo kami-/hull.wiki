@@ -2,7 +2,7 @@
 * *[Enhancement]* - Default weather is now random
 * *[Enhancement]* - JIP detection with date, weather and safety timer sync
 * *[Enhancement]* - ORBAT now contains all units with their classes
-* *[Fix]* - Fixed #2 
+* *[Fix]* - Fixed isse [#3](https://github.com/kami-/hull/issues/2) causing stuttering
 * *[Fix]* - Non-Hull units won't spam RPT with errors
 
 ---
