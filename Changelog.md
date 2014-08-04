@@ -1,3 +1,14 @@
+###[v0.5.0](https://github.com/kami-/hull/releases/tag/v0.5.0)
+* *[Enhancement]* - Addonized
+* *[Enhancement]* - Safety Timer now counts upwards and can only be disabled by host
+* *[Enhancement]* - 4 man command group
+* *[Enhancement]* - HC slot added
+* *[Enhancement]* - ORBAT now contains Hull version
+* *[Feature]* - Editor modules to disable fire team and group markers
+* *[Feature]* - Vehicle and ammobox gear teamplates and assignment
+
+---
+
 ###[v0.4.0](https://github.com/kami-/hull/releases/tag/v0.4.0)
 * *[Enhancement]* - Default weather is now random
 * *[Enhancement]* - JIP detection with date, weather and safety timer sync
