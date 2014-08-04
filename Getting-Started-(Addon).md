@@ -11,9 +11,9 @@ Default Hull briefing templates can be found in the `hull\briefing` folder, wher
 ##Gear Teamplates
 
 Gear templates are collections of gear classes, that are used to assign gear to units, vehicles and ammoboxes.
-Hull has a number of default gear templates available, that you can find at [link to correct folder](https://github.com/kami-/hull).
+Hull has a number of default gear templates available, that you can find at [gear folder](https://github.com/kami-/hull/tree/master/hull/gear).
 
 ##Faction mapping
 
 Faction mapping lets you assign a default gear template to a faction. This lets you to ommit the gear template argument from the unit's initialization, which will use the gear template definded by the faction mapping.
-The default faction mapping can be found at [link to faction mapping](https://github.com/kami-/hull).
+The default faction mapping can be found at [factions.h](https://github.com/kami-/hull/blob/master/hull/gear/factions.h).
