@@ -1,5 +1,5 @@
 Faction mapping lets you assign a default gear template to a faction. This lets you to ommit the gear template argument from the unit's initialization, which will use the gear template definded by the faction mapping.
-The default faction mapping can be found at [link to faction mapping](https://github.com/kami-/hull).
+The default faction mapping can be found at [factions.h](https://github.com/kami-/hull/blob/master/hull/gear/factions.h).
 
 To add or change a faction mapping you have to edit the field `faction[]` of the `Hull >> Gear` class hierarchy in file `hull\hull.h`.
 
@@ -26,7 +26,7 @@ class Hull {
 
 ### Overwrite gear template of default faction
 
-The default faction mapping can be found at [link to faction mapping](https://github.com/kami-/hull).
+The default faction mapping can be found at [factions.h](https://github.com/kami-/hull/blob/master/hull/gear/factions.h).
 
 Lets say you want to overwrite the default gear template of faction `USMC` from `M4SOC` to `M4`.
 
