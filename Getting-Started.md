@@ -9,7 +9,7 @@ Extract into the ArmA 2 OA Directory, by default this is located in:
 
 After extraction it should look like this: Steam/Steamapps/Common/ArmA 2 operation arrowhead/@hull
 
-You'll also need add a Launch Parameter to Steam, in order to do so right-click on ArmA 2 OA and click Properties and then Set Launch Options. In the window that opens enter in:```-mod=@hull```
+You'll also need add a Launch Parameter to Steam, in order to do so right-click on ArmA 2 OA and click Properties and then Set Launch Options. In the window that opens enter the following:```-mod=@hull```
 
 ***
 _Mandatory adddon istalling tutorial_
