@@ -1,5 +1,17 @@
 #Install
 
+##Mod setup (Client)
+Extract into the ArmA 2 OA Directory, by default this is located in:
+
+```32-Bit - C:/Program Files/Steam/Steamapps/Common/ArmA 2 operation arrowhead/```
+
+```64-Bit - C:/Program Files (x86)/Steam/Steamapps/Common/ArmA 2 operation arrowhead/```
+
+After extraction it should look like this: Steam/Steamapps/Common/ArmA 2 operation arrowhead/@hull
+
+You'll also need add a Launch Parameter to Steam, in order to do so right-click on ArmA 2 OA and click Properties and then Set Launch Options. In the window that opens enter in:```-mod=@hull```
+
+***
 _Mandatory adddon istalling tutorial_
 
 Copy the sample Hull mission's `description.ext` and `hull\` folder into your mission's root folder.
