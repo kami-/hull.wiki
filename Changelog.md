@@ -1,3 +1,10 @@
+###[v0.5.1](https://github.com/kami-/hull/releases/tag/v0.5.1)
+* *[Enhancement]* - Individual gear fields are now read from mission config, instead of class only
+* *[Fix]* - JIP and spectator ACRE issue possible fix
+* *[Fix]* - Fixed weather sync
+
+---
+
 ###[v0.5.0](https://github.com/kami-/hull/releases/tag/v0.5.0)
 * *[Enhancement]* - Addonized
 * *[Enhancement]* - Safety Timer now counts upwards and can only be disabled by host
