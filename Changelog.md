@@ -1,3 +1,15 @@
+###[v0.6.0](https://github.com/kami-/hull/releases/tag/v0.6.0)
+* *[Feature]* - Vehicle init can now use factions too
+* *[Enhancement]* - Informs player to restart TS when player is JIP
+* *[Fix #10]* - Added GPMG for BAF MMG
+* *[Fix #11]* - Using class with full inventory slots
+* *[Fix #12]* - Can disable weapon safety in local MP and SP
+* *[Fix #14]* - XO markers are properly removed with module
+* *[Fix]* - Readded missing 343s for AARs
+* *[Fix]* - Possible fix for medical gear in JIP slots
+
+---
+
 ###[v0.5.1](https://github.com/kami-/hull/releases/tag/v0.5.1)
 * *[Enhancement]* - Individual gear fields are now read from mission config, instead of class only
 * *[Fix]* - JIP and spectator ACRE issue possible fix
