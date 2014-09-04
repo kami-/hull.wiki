@@ -1,3 +1,9 @@
+###[v0.6.1](https://github.com/kami-/hull/releases/tag/v0.6.1)
+* *[Fix]* - Fixed function name causing server not initializing properly
+* *[Fix]* - Typo fix in gear log message
+
+---
+
 ###[v0.6.0](https://github.com/kami-/hull/releases/tag/v0.6.0)
 * *[Feature]* - Vehicle init can now use factions too
 * *[Enhancement]* - Informs player to restart TS when player is JIP
