@@ -1,6 +1,7 @@
 ###[v0.6.0](https://github.com/kami-/hull/releases/tag/v0.6.0)
 * *[Feature]* - Vehicle init can now use factions too
 * *[Enhancement]* - Informs player to restart TS when player is JIP
+* *[Enhancement]* - Added all factions to sample mission from Hull Factions
 * *[Fix #10]* - Added GPMG for BAF MMG
 * *[Fix #11]* - Using class with full inventory slots
 * *[Fix #12]* - Can disable weapon safety in local MP and SP
