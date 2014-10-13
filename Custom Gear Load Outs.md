@@ -62,7 +62,7 @@ class Hull {
     class Gear {
         #include "delta_force.h"
         factions[] = {
-            {"BLU_F", "delta_force"}
+            {"USMC", "delta_force"}
         };
     };
     ...
