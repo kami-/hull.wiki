@@ -36,7 +36,7 @@ Because ```ruck = "ACE_CharliePack";``` is defined in the base class, we don't n
 
 ### Overwrite gear template of default faction with custom gear template
 
-Lets say you want to overwrite the default gear template of faction `USMC` from `M4SOC` to a custom template you've created called `delta_force`. The template should be in the `hull\gear` folder and the file should be called `delta_force.h`. The class should be named `Delta_Force` and should have the base gear classes `Rifleman` and `Vehicle` defined, it should look like this:
+Lets say you want to overwrite the default gear template of faction `USMC` from `M4SOC` to a custom template you've created called `delta_force`. The template should be in the `hull\` folder and the file should be called `delta_force.h`. The class should be named `Delta_Force` and should have the base gear classes `Rifleman` and `Vehicle` defined, it should look like this:
 
 ```c++
 class delta_force {
