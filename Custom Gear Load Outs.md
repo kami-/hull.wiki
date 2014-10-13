@@ -1,7 +1,6 @@
-
 ### Modifying a default gear template
 
-For mission-specific purposes you may want to change the default gear for the sake of mission context (no radios/less ammo/different weapons etc). To do this you'll need to manually include a local copy of your custom gear file in your mission. The default load outs are available here: [Default Gear](https://github.com/kami-/hull/tree/master/hull/gear). Chose the load out file you wish to modify from here and place it in your mission_name\hull\ folder.
+For mission-specific purposes you may want to change the default gear for the sake of mission context (no radios/less ammo/different weapons etc). To do this you'll need to manually include a local copy of your custom gear file in your mission. The default load outs are available here: [Default Gear](https://github.com/kami-/hull/tree/master/hull/gear). Chose the load out file you wish to modify from here and place it in your `hull\` folder.
 
 Open the file in your preferred text editor. All the gear is inherited on a class based system. This works as follows:
 ```c++
