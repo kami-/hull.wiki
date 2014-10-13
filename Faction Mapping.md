@@ -46,38 +46,3 @@ class Hull {
     ...
 };
 ```
-
-### Overwrite gear template of default faction with custom gear template
-
-Lets say you want to overwrite the default gear template of faction `BLU_F` from `MX` to a custom template you've created called `YourCustomM16A2`. The template should be in the `hull\gear` folder and the file should be called `YourCustomM16A2.h`. The class should be named `YourCustomM16A2` and should have the base gear classes `Rifleman` and `Vehicle` defined, it should look like this:
-
-```c++
-class YourCustomM16A2 {
-    ...
-    class Rifleman {
-        ....
-    };
-    ...
-    class Vehicle {
-        ....
-    };
-};
-```
-
-* Open file `hull\hull.h`
-* Include the gear template file with `#include "gear\YourCustomM16A2.h"` in the `Hull >> Gear` class.
-* Find field `factions[]` in the `Hull >> Gear` class hierarchy.
-* Append a new line in this format `{"<faction name>", "<gear template>"}`, in our case `{"BLU_F", "YourCustomM16A2"}`. It should look like this:
-
-```c++
-class Hull {
-    ...
-    class Gear {
-        #include "gear\YourCustomM16A2.h"
-        factions[] = {
-            {"BLU_F", "YourCustomM16A2"}
-        };
-    };
-    ...
-};
-```
