@@ -52,7 +52,7 @@ class delta_force {
 ```
 
 * Open file `hull\hull.h`
-* Include the gear template file with `#include "gear\delta_force.h"` in the `Hull >> Gear` class.
+* Include the gear template file with `#include "delta_force.h"` in the `Hull >> Gear` class.
 * Find field `factions[]` in the `Hull >> Gear` class hierarchy.
 * Append a new line in this format `{"<faction name>", "<gear template>"}`, in our case `{"USMC", "delta_force"}`. It should look like this:
 
@@ -60,7 +60,7 @@ class delta_force {
 class Hull {
     ...
     class Gear {
-        #include "gear\delta_force.h"
+        #include "delta_force.h"
         factions[] = {
             {"BLU_F", "delta_force"}
         };
