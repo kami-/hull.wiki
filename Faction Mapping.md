@@ -46,3 +46,7 @@ class Hull {
     ...
 };
 ```
+
+### Making changes while editing
+
+Please make note that if you edit ```hull\hull.h``` while in the editor map overview, you need to reload the editor by going back to the main menu and selecting Editor again for the changes to take effect. Arma initializes some hull files before you actively preview the mission.
