@@ -1,3 +1,8 @@
+###[v0.6.2](https://github.com/kami-/hull/releases/tag/v0.6.2)
+* *[Fix]* - Fixed error on emtpy string for ruck in gear templates
+
+---
+
 ###[v0.6.1](https://github.com/kami-/hull/releases/tag/v0.6.1)
 * *[Fix]* - Fixed function name causing server not initializing properly
 * *[Fix]* - Typo fix in gear log message
