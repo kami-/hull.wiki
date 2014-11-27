@@ -1,4 +1,6 @@
 ###[v0.6.2](https://github.com/kami-/hull/releases/tag/v0.6.2)
+* *[Feature]* - Added Arma 3 like corpse and wreck removal. See [decription.ext snytax](https://community.bistudio.com/wiki/Description.ext#corpseManagerMode)
+* *[Fix [#15](https://github.com/kami-/hull/issues/15)]* - Fixed duplicate radio assignment
 * *[Fix]* - Fixed error on emtpy string for ruck in gear templates
 
 ---
