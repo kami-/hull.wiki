@@ -68,13 +68,13 @@ Called when safety timer is disabled.
 
 ####`mission_jip_sending`
 * **Arguments:** `_player` - The remote player object that the JIP data will be sent to
-* **Locality:** server
+* **Locality:** server (dedicated environment only)
 
 Called when JIP data is being sent from the server to a player. The return value of the script will also be sent to the player and can be processed by the `mission_jip_received` event.
 
 
 ####`mission_jip_received`
 * **Arguments:** `_arguments` - The return value of `mission_jip_sending` event script
-* **Locality:** client
+* **Locality:** client (dedicated environment only)
 
 Called when JIP data is received from the server. Can be used with the `mission_jip_sending` event script to process and syncronize data recevied from the server.
