@@ -1,3 +1,10 @@
+###[v0.7.0](https://github.com/kami-/hull/releases/tag/v0.7.0)
+* *[Enhancement]* - Confirmation for weapon safety disabling
+* *[Feature]* - Run code on Hull [events](https://github.com/kami-/hull/wiki/Events)
+* *[Enhancement]* - GC was reimplemented, no longer imitates useless Arma 3 implementation
+
+---
+
 ###[v0.6.2](https://github.com/kami-/hull/releases/tag/v0.6.2)
 * *[Feature]* - Added Arma 3 like corpse and wreck removal. See [decription.ext](https://community.bistudio.com/wiki/Description.ext#corpseManagerMode) values 
 * *[Fix [#15](https://github.com/kami-/hull/issues/15)]* - Fixed duplicate radio assignment
