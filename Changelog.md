@@ -1,3 +1,9 @@
+###[v0.7.1](https://github.com/kami-/hull/releases/tag/v0.7.1)
+* *[Enhancement]* - Safety timer is disabled in SP
+* *[Fix]* - Playable units are ignored by GC, which should fix ACRE spectator issues
+
+---
+
 ###[v0.7.0](https://github.com/kami-/hull/releases/tag/v0.7.0)
 * *[Enhancement]* - Confirmation for weapon safety disabling
 * *[Feature]* - Run code on Hull [events](https://github.com/kami-/hull/wiki/Events)
