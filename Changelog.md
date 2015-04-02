@@ -1,6 +1,6 @@
 ###[v0.7.1](https://github.com/kami-/hull/releases/tag/v0.7.1)
-* *[Enhancement]* - Safety timer is disabled in SP
-* *[Fix]* - Playable units are ignored by GC, which should fix ACRE spectator issues
+* *[Enhancement]* - No confirmation and countdown for safety timer in SP.
+* *[Fix]* - Playable units are ignored by GC, which should fix ACRE spectator issues.
 
 ---
 
